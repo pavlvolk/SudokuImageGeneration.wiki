@@ -1,6 +1,6 @@
 Welcome to the SudokuImageGeneration wiki!
 
-* Vergleich CSP/SAT
+* Paul: Vergleich CSP/SAT
 * Regeln für partielle Sudokus (wo müssen wie viele Felder sein?, ...)
 * Frontend (4x4, 6x6, 9x9): Eingabe von Feldern, Ausgabe von erzeugtem partiellen Sudoku, Ausgabe von ausgefüllten Sudoku (Lösung)
-* eindeutig Vervollständigbare: Code anschauen, überlegen wie man auf Sudoku erweitern kann, ...
+* Hannes: eindeutig Vervollständigbare: Code anschauen, überlegen wie man auf Sudoku erweitern kann, ...
