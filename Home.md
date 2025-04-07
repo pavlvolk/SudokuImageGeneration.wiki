@@ -9,8 +9,8 @@ Woche1:
 
 Woche2:
 * Paul: Zeiten überprüfen, Rust machen
-* Basti: 
+* Basti: Schnittstelle zwischen Frontend und Backend, Latex Dokument für Dokumentation
 * Sammy: Output machen, Ladescreen, Übergabeliste + Modus und Größe
-* Hannes: Auf 4*4 und 6*6 erweitern und festlegen der Werte der ersten Zeile und Spalte
+* Hannes: Auf 4x4 und 6x6 erweitern und festlegen der Werte der ersten Zeile und Spalte
 
 Jeder: das bisher gemachte in die Doku schreiben
