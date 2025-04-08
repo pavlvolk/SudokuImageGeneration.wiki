@@ -14,3 +14,6 @@ Woche2:
 * Hannes: Auf 4x4 und 6x6 erweitern und festlegen der Werte der ersten Zeile und Spalte
 
 Jeder: das bisher gemachte in die Doku schreiben
+
+Frage:
+Validierung(z.B. ob mindestens 20 Felder angeklickt sind) in Frontend schon machen und direkt Feedback geben oder erst im Backend machen?
