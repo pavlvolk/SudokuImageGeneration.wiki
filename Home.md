@@ -13,6 +13,11 @@ Woche2:
 * Sammy: Output machen, Ladescreen, Übergabeliste + Modus und Größe
 * Hannes: Auf 4x4 und 6x6 erweitern und festlegen der Werte der ersten Zeile und Spalte
 
+Woche3:
+* Paul: in Rust machen, Zeiten ausweiten
+* Basti: Schnittstelle
+* Sammy: Logik mit reinbringen, keine wiedersprüchliche sudoku, mindestens 17 Hinweise, 2 pro Dreierblock an Spalte und Zeile
+* Hannes: 
 Jeder: das bisher gemachte in die Doku schreiben
 
 Frage:
