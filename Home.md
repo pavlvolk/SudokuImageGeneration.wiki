@@ -18,7 +18,8 @@ Woche3:
 * Basti: Schnittstelle
 * Sammy: Logik mit reinbringen, keine wiedersprüchliche sudoku, mindestens 17 Hinweise, 2 pro Dreierblock an Spalte und Zeile
 * Hannes: randomisiertes Backtracking
-Jeder: das bisher gemachte in die Doku schreiben
+
+Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
 Validierung(z.B. ob mindestens 20 Felder angeklickt sind) in Frontend schon machen und direkt Feedback geben oder erst im Backend machen?
