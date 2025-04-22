@@ -16,8 +16,14 @@ Woche2:
 Woche3:
 * Paul: in Rust machen, Zeiten ausweiten
 * Basti: Schnittstelle
-* Sammy: Logik mit reinbringen, keine wiedersprüchliche sudoku, mindestens 17 Hinweise, 2 pro Dreierblock an Spalte und Zeile
+* Sammy: Logik mit reinbringen, keine widersprüchliche Sudoku, mindestens 17 Hinweise, 2 pro Dreierblock an Spalte und Zeile
 * Hannes: randomisiertes Backtracking
+
+Woche4:
+* Paul: in Rust implementieren, (Zeiten auswerten)
+* Basti: Schnittstelle
+* Sammy: Anzeigen was das Problem ist, Kommentare, optimieren
+* Hannes: Kommentare, Funktion was Frontend als Übergabe hat
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
