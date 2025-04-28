@@ -25,6 +25,12 @@ Woche4:
 * Sammy: Anzeigen was das Problem ist, Kommentare, optimieren
 * Hannes: Kommentare, Funktion was Frontend als Übergabe hat
 
+Woche5:
+* Paul: Doku, Implementierung optimieren, Zusammenbringen von Hannes und Pauls Code
+* Basti: Doku, auch für dein Ding am Anfang mit ein paar Referenzen, Schnittstelle fertig machen
+* Sammy: Doku!, Frontend fertig machen
+* Hannes: Doku, Testen um Wahrscheinlichkeiten zu berechnen für eindeutige Sudokus abhängig von der Anzahl der Hinweise
+
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
