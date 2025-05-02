@@ -41,4 +41,4 @@ Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
 Validierung(z.B. ob mindestens 20 Felder angeklickt sind) in Frontend schon machen und direkt Feedback geben oder erst im Backend machen?
-* Website über Uni hosten
+* Website über Uni hosten, sollen wir das anvisieren und wenn ja wie machen wir das mit der Sicherheit?
