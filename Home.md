@@ -31,6 +31,12 @@ Woche5:
 * Sammy: Doku!, Frontend fertig machen
 * Hannes: Doku, Testen um Wahrscheinlichkeiten zu berechnen für eindeutige Sudokus abhängig von der Anzahl der Hinweise
 
+Woche6: 
+* Paul: Doku!!, Threads??
+* Basti: deinen Doku Teil erweitern, Schnittstelle mit Funktion calculate_solution()
+* Sammy: Button mit Sudoku-Regeln, dynamisch, mit Farben experimentieren, Doku!
+* Hannes: 17 Hinweisen testen, Wahrscheinlichkeiten berechnen, Doku
+
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
