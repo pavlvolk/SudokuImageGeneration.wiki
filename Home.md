@@ -37,6 +37,8 @@ Woche6:
 * Sammy: Button mit Sudoku-Regeln, dynamisch, mit Farben experimentieren, Doku!
 * Hannes: 17 Hinweisen testen, Wahrscheinlichkeiten berechnen, Doku
 
+Woche7:
+* Paul & Hannes: Threads, nochmal testen auf Eindeutigkeit, Zeilen und Spaltenvertauschungen rückgängig machen, Am Ende zufällig eine der 9! verschiedenen Zahlenpermutationen draufhauen
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
