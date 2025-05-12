@@ -39,6 +39,8 @@ Woche6:
 
 Woche7:
 * Paul & Hannes: Threads, nochmal testen auf Eindeutigkeit, Zeilen und Spaltenvertauschungen rückgängig machen, Am Ende zufällig eine der 9! verschiedenen Zahlenpermutationen draufhauen
+
+
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
