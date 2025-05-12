@@ -38,7 +38,9 @@ Woche6:
 * Hannes: 17 Hinweisen testen, Wahrscheinlichkeiten berechnen, Doku
 
 Woche7:
-* Paul & Hannes: Threads, nochmal testen auf Eindeutigkeit, Zeilen und Spaltenvertauschungen rückgängig machen, Am Ende zufällig eine der 9! verschiedenen Zahlenpermutationen draufhauen
+* Paul & Hannes: GitHub for large files, nochmal testen auf Eindeutigkeit, Zeilen und Spaltenvertauschungen rückgängig machen, Am Ende zufällig eine der 9! verschiedenen Zahlenpermutationen draufhauen
+* Basti: Cuda Threads wie ist der Zugriff geregelt auf Dateien? Im Notfall 10 einzelne Dateien
+* Sammy: richtige Ausgabe, boolean, Bieber, Grid auf Solution hauen
 
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
