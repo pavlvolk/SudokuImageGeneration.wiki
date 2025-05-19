@@ -42,6 +42,11 @@ Woche7:
 * Basti: Cuda Threads wie ist der Zugriff geregelt auf Dateien? Im Notfall 10 einzelne Dateien
 * Sammy: richtige Ausgabe, boolean, Bieber, Grid auf Solution hauen
 
+Woche8:
+* Sammy: richtige Ausgabe, boolean, Bieber, Grid auf Solution hauen
+* Paul & Hannes: GitHub for large files, 9! verschiedene Zahlenpermutationen, 17er runterladen und anschauen
+* Basti: Cuda einbauen ==> mit Paul und Sammy besprechen
+
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
