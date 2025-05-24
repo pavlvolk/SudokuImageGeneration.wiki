@@ -49,6 +49,10 @@ Woche8:
 
 
 ==> warum so speichern wenn wir es eh parsen
+==> Frontendausgabe (Grid draufhauen, was passiert bei None?)
+==> 4 und 6
+==> Kuda
+
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
