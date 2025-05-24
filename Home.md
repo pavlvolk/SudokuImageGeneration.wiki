@@ -48,6 +48,8 @@ Woche8:
 * Basti: Cuda einbauen => mit Paul und Hannes besprechen
 
 
+==> warum so speichern wenn wir es eh parsen
+
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
