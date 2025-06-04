@@ -60,7 +60,7 @@ Woche8:
 * Selber auffüllen
 * Lösungen verbessern um so Quadrate zu entfernen✅
 * Bildeingabe und daraufhin Sudoku erstellen
-* Fehler bei +1
+* Fehler bei +1✅
 
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
