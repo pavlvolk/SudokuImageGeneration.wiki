@@ -58,7 +58,7 @@ Woche8:
 * Kuda
 * Schwierigkeiten
 * Selber auffüllen
-* Lösungen verbessern um so Quadrate zu entfernen
+* Lösungen verbessern um so Quadrate zu entfernen✅
 * Bildeingabe und daraufhin Sudoku erstellen
 * Fehler bei +1
 
