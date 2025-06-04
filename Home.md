@@ -47,6 +47,11 @@ Woche8:
 * Paul & Hannes: GitHub for large files, 9! verschiedene Zahlenpermutationen, 17er runterladen und anschauen
 * Basti: Cuda einbauen => mit Paul und Hannes besprechen
 
+
+
+***
+
+
 * warum so speichern wenn wir es eh parsen
 * Frontendausgabe (Grid draufhauen, was passiert bei None?)
 * 4 und 6
