@@ -69,7 +69,7 @@ Frontend:
 * Ausgabe die Zahlen hervorheben: entweder dicker und größer oder Feld leicht grauen, oder beides
 * bei Zahleneingabe mit Pfeilen durchnavigieren können
 * Output PDF bearbeiten, muss schöner aussehen und volle Lösung auch dazu
-* Änderungs-Zahl fixen: wenn man zwischen den Modi wechselt setzt sich die Zahl nicht zurück
+* Änderungs-Zahl fixen: wenn man zwischen den Modi wechselt setzt sich die Zahl nicht zurück, dadurch kann man Sudokus losschicken die zu wenige Zahlen haben
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
