@@ -63,6 +63,14 @@ Woche8:
 * Fehler bei +1✅
 
 
+***
+Frontend:
+* Fehlerfall betrachten: None
+* Ausgabe die Zahlen hervorheben: entweder dicker und größer oder Feld leicht grauen, oder beides
+* bei Zahleneingabe mit Pfeilen durchnavigieren können
+* Output PDF bearbeiten, muss schöner aussehen und volle Lösung auch dazu
+* 
+
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
 Frage:
