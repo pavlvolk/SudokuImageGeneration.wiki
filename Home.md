@@ -47,7 +47,11 @@ Woche8:
 * Paul & Hannes: GitHub for large files, 9! verschiedene Zahlenpermutationen, 17er runterladen und anschauen
 * Basti: Cuda einbauen => mit Paul und Hannes besprechen
 
-
+Woche 16.06:
+* Paul: Schwierigkeit
+* Sammy: Frontend fixen(alle Punkte von unten)
+* Basti: Kuda Threads
+* Hannes: thread_calculation Funktion, Bild eingeben
 
 ***
 
@@ -65,7 +69,7 @@ Woche8:
 
 ***
 Frontend:
-* Fehlerfall betrachten: None
+* Fehlerfall betrachten: None, es soll weitere Eingabe möglich sein und nicht so eine komische Fehlermeldung kommen (es ist ja kein wirklicher Fehler)
 * Ausgabe die Zahlen hervorheben: entweder dicker und größer oder Feld leicht grauen, oder beides
 * bei Zahleneingabe mit Pfeilen durchnavigieren können
 * Output PDF bearbeiten, muss schöner aussehen und volle Lösung auch dazu
