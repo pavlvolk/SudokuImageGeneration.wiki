@@ -56,7 +56,7 @@ Woche 16.06:
 ***
 
 
-* warum so speichern wenn wir es eh parsen
+* warum so speichern wenn wir es eh parsen✅
 * Frontendausgabe (Grid draufhauen, was passiert bei None?)
 * 4 und 6
 * Kuda
@@ -75,7 +75,7 @@ Frontend:
 * Output PDF bearbeiten, muss schöner aussehen und volle Lösung auch dazu
 * Änderungs-Zahl fixen: wenn man zwischen den Modi wechselt setzt sich die Zahl nicht zurück, dadurch kann man Sudokus losschicken die zu wenige Zahlen haben
 * Sudokus werden abgeschickt, wenn noch Felder rot sind, also du testest nur auf die Anzahl der gesamten Hinweise
-* Während der Berechnung Eingabe sperren
+* Während der Berechnung Eingabe sperren✅
 
 Jeder: das bisher gemachte in die Doku schreiben!!!
 
